@@ -9,10 +9,10 @@ CREATE DATABASE FinanceManagement;
 USE FinanceManagement;
 
 -- ETAPA 4: Criar a tabela Categories
-CREATE TABLE Categories (
-    category_id INT IDENTITY(1,1) PRIMARY KEY,
-    name VARCHAR(100) NOT NULL
-);
+--CREATE TABLE Categories (
+--   category_id INT IDENTITY(1,1) PRIMARY KEY,
+--   name VARCHAR(100) NOT NULL
+--);
 
 
 -- ETAPA 5: Inserir as categorias
